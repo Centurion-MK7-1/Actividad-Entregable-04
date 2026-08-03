@@ -1,10 +1,10 @@
-## WhatsApp-Chat - JavaScript and PHP ##
-## How to run project: ##<br/>
-1) Start apache and mysql and launch site on browser<br/>
-2) Copy and paste content file `sql.sql` in `MySQL`<br/>
-3) Insert credentials for access in database `MySQL`, <b>line 5</b> the file `functions.php`<br/>
+## Golden-Chat - JavaScript and PHP ##
+## Cómo ejecutar el proyecto: ##<br/>
+1) Inicia Apache y MySQL, y abre el sitio en el navegador<br/>
+2) Copiar y pegar el archivo de contenido `sql.sql` en `MySQL`<br/>
+3) Introduzca las credenciales para acceder a la base de datos. `MySQL`, <b>line 5</b> el archivo `functions.php`<br/>
 
-## Initial credentials ##
+## Credenciales iniciales ##
 ## user one ##
 username: wagner<br/>
 password: 123456
@@ -17,14 +17,12 @@ password: 123456
 username: dennis<br/>
 password: 123456
 
-## map (archives more importants) ##
+## map (archivos más importantes) ##
 <pre>
 www
-   whatsapp-chat
+      html
                 admin
                 chat.php
-                creat_user.php
-                home.php
                 assets/
                       js/
                       datastore.js
@@ -34,28 +32,13 @@ www
                 index.php
                 login.php
                 README.MD
-                register.php
                 sql.sql
 </pre>
 
-## Whatsapp Web - Frontend ##
+## Chat Web - Frontend ##
 
+## NOTA IMPORTANTE ##
 
-> The frontend of the Whatsapp Web chat app is built using Bootstrap. It also has contains design to edit profile, send chat messages (client only, no server) and display notifications for unread messages.
-
-[Click Here](https://anishghosh103.github.io/whatsapp) to check the website.
-
-## Whatsapp Web - Backend and Update Frontend ##
-
-
-> The backend of the Whatsapp Web chat app is built using PHP
-
-[Click Here](https://github.com/wagnerfillio) to check the website.
-
-## IMPORTANT NOTE ##
-
-
-
-> This application is not yet running in real time. Any help to include the Node Socket IO will be welcome. The tests to receive new messages are being performed through the first option in the chat screen, `check new message`
+> Cualquier ayuda para incluir Node Socket IO será bienvenida. Las pruebas para recibir nuevos mensajes se están realizando a través de la primera opción en la pantalla de chat, `check new message`
 
 Thanks
