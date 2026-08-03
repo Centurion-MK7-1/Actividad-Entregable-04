@@ -3,7 +3,7 @@
 
 > All changes will be documented in this file
 
-### [0.0.2] - 2019-03-15
+### [0.0.2] - 2026-07-12
 
 ### Added
 - Added new option to `Back Home` in chat
@@ -25,7 +25,7 @@
 
 > Display in the chat list, only chat partners
 
-### [0.0.1] - 2019-03-15
+### [0.0.1] - 2026-07-12
 
 ### Added
 - Added `CHANGELOG.md`.
